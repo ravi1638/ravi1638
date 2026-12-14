@@ -1,7 +1,7 @@
 # 💫 About Me:
 🔭 Currently working on Data Analytics and Power BI projects.<br><br>🤝 Open to collaborating on Data Analytics and Business Intelligence projects.<br><br>🌱 Improving my skills in SQL, Power BI, DAX, and business analytics.<br><br>💬 Feel free to ask me about Power BI, Excel, SQL, and data visualization.<br><br>⚡ Outside work, I enjoy watching movies and playing cricket!
 
-# 📌 Featured Projects
+## 📌 Featured Projects
 [**Brazilian E-Commerce Sales & Customer Analytics Dashboard**](https://github.com/ravi1638/brazilian-ecommerce-powerbi-dashboard) — Power BI, DAX & Power Query analysis of 100K+ orders; built an interactive dashboard covering sales, customer behaviour, product and seller performance, and delivery insights.
 
 
