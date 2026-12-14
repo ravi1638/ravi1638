@@ -2,6 +2,9 @@
 🔭 Currently working on Data Analytics and Power BI projects.<br><br>🤝 Open to collaborating on Data Analytics and Business Intelligence projects.<br><br>🌱 Improving my skills in SQL, Power BI, DAX, and business analytics.<br><br>💬 Feel free to ask me about Power BI, Excel, SQL, and data visualization.<br><br>⚡ Outside work, I enjoy watching movies and playing cricket!
 
 
+## 🌐 Socials:
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ravitejaiit007@gmail.com) 
+
 # 💻 Tech Stack:
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 # 📊 GitHub Stats:
